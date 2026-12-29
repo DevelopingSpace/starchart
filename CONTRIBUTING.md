@@ -108,7 +108,13 @@ Assuming your development environment has been set up, follow these steps to run
    npm run docker
    ```
 
-2. Run the end-to-end tests. There are two ways to do this:
+2. Setup the test database.
+
+   ```bash
+   npm run setup:test
+   ```
+
+3. Run the end-to-end tests. There are two ways to do this:
 
    i. Build the app, start it, and run the tests. This is the same script that is used by our CI E2E tests.
 

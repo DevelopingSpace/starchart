@@ -168,7 +168,7 @@ Here we can see the state of each container running on the nodes in the swarm. S
 
 ## Automatic Webhook Deployment Setup
 
-Automatic deployments from GitHub Actions are done via a webhook in a continuous integration workflow. See the [Webhook Deploy docs in webhook/](webhook/README.md) for details about how to setup the deployment webhook.
+Automatic deployments from GitHub Actions are done via a webhook in a continuous integration workflow. See the [Webhook Deploy docs](webhook.md) for details about how to setup the deployment webhook.
 
 ## Maintenance
 
